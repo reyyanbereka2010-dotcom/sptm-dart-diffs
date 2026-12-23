@@ -1,0 +1,89 @@
+name: Discover SPTM and DART diffs
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      device:
+        description: Optional device filter (e.g. iPhone17,5)
+        type: string
+        default: ""
+      limit:
+        description: Max new comparison bundles per run
+        type: string
+        default: "3"
+      dry_run:
+        description: Only list pending comparisons without extracting
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: sptm-dart-discover-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install llvm-objdump
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq llvm
+          sudo ln -sf "$(command -v llvm-objdump)" /usr/local/bin/llvm-objdump
+
+      - name: Install ipsw CLI (checksum-verified)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          gh release download --repo blacktop/ipsw \
+            --pattern "*linux_x86_64.tar.gz" \
+            --pattern "checksums.txt" \
+            --dir "$tmp"
+          tarball="$(ls "$tmp"/*linux_x86_64.tar.gz)"
+          (cd "$tmp" && grep "$(basename "$tarball")" checksums.txt | sha256sum -c -)
+          tar -xzf "$tarball" -C "$tmp" ipsw
+          sudo install -m 0755 "$tmp/ipsw" /usr/local/bin/ipsw
+          rm -rf "$tmp"
+          ipsw version
+
+      - name: Run SPTM & DART discovery and diff
+        run: |
+          set -euo pipefail
+          args=(discover --limit "${{ inputs.limit || '3' }}")
+          if [[ -n "${{ inputs.device }}" ]]; then
+            args+=(--device "${{ inputs.device }}")
+          fi
+          if [[ "${{ inputs.dry_run }}" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          python3 scripts/sptm_dart_diff.py "${args[@]}"
+
+      - name: Commit and push new diffs
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          set -euo pipefail
+          git add diffs manifests README.md
+          if git diff --cached --quiet; then
+            echo "No new SPTM or DART diffs to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(diff): update SPTM & DART firmware diffs"
+          git push

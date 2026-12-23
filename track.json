@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "sptm-dart-diffs",
+  "platform": "iOS",
+  "major_version": 27,
+  "channels": ["release", "beta", "rc"],
+  "dart_kext_patterns": [
+    "DART"
+  ],
+  "tracks": [
+    {
+      "device": "iPhone17,5",
+      "soc": "t8140",
+      "label": "iPhone 16e (A18 / t8140)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.0",
+        "build": "24A437"
+      }
+    },
+    {
+      "device": "iPhone14,6",
+      "soc": "t8110",
+      "label": "iPhone SE 3 (A15 / t8110)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.0",
+        "build": "24A437"
+      }
+    }
+  ]
+}

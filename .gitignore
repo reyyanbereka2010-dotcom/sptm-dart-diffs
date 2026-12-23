@@ -1,0 +1,25 @@
+# Firmware & binary artifacts (never commit raw Apple binaries)
+*.ipsw
+*.ota
+*.im4p
+*.img4
+*.bin
+*.decompressed
+kernelcache*
+sptm.*.release
+sptm_*.bin
+txm.*.release
+txm_*.bin
+.cache/
+cache/
+tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
