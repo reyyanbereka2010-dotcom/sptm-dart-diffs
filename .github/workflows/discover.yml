@@ -52,11 +52,11 @@ jobs:
           set -euo pipefail
           tmp="$(mktemp -d)"
           gh release download --repo blacktop/ipsw \
-            --pattern "*linux_x86_64.tar.gz" \
+            --pattern "ipsw_*_linux_x86_64.tar.gz" \
             --pattern "checksums.txt" \
             --dir "$tmp"
-          tarball="$(ls "$tmp"/*linux_x86_64.tar.gz)"
-          (cd "$tmp" && grep "$(basename "$tarball")" checksums.txt | sha256sum -c -)
+          tarball="$(ls "$tmp"/ipsw_*_linux_x86_64.tar.gz)"
+          (cd "$tmp" && grep -E "[[:space:]]$(basename "$tarball")$" checksums.txt | sha256sum -c -)
           tar -xzf "$tarball" -C "$tmp" ipsw
           sudo install -m 0755 "$tmp/ipsw" /usr/local/bin/ipsw
           rm -rf "$tmp"
