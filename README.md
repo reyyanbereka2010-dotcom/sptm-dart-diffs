@@ -8,6 +8,8 @@ Automated high-level firmware diff archive for Apple **SPTM** (Secure Page Table
 
 | Device | Comparison | SPTM | DART | Manifest |
 | :--- | :--- | :--- | :--- | :--- |
+| `iPhone14,6` | [27.0 (24A437) → 27.2 beta (24B5084k)](diffs/iPhone14,6/27_0_24A437_vs_27_2_24B5084k/README.md) | [105 fnΔ, +11/-2 str](diffs/iPhone14,6/27_0_24A437_vs_27_2_24B5084k/SPTM.md) | [1 kextΔ, 84 fnΔ](diffs/iPhone14,6/27_0_24A437_vs_27_2_24B5084k/DART.md) | [provenance](manifests/iPhone14,6/27_0_24A437_vs_27_2_24B5084k.json) |
+| `iPhone14,6` | [27.2 beta (24B5084k) → 27.2 beta 2 (24B5089g)](diffs/iPhone14,6/27_2_24B5084k_vs_27_2_24B5089g/README.md) | [99 fnΔ, +2/-1 str](diffs/iPhone14,6/27_2_24B5084k_vs_27_2_24B5089g/SPTM.md) | [2 kextΔ, 38 fnΔ](diffs/iPhone14,6/27_2_24B5084k_vs_27_2_24B5089g/DART.md) | [provenance](manifests/iPhone14,6/27_2_24B5084k_vs_27_2_24B5089g.json) |
 | `iPhone17,5` | [27.0 (24A437) → 27.2 beta (24B5084k)](diffs/iPhone17,5/27_0_24A437_vs_27_2_24B5084k/README.md) | [108 fnΔ, +11/-2 str](diffs/iPhone17,5/27_0_24A437_vs_27_2_24B5084k/SPTM.md) | [2 kextΔ, 85 fnΔ](diffs/iPhone17,5/27_0_24A437_vs_27_2_24B5084k/DART.md) | [provenance](manifests/iPhone17,5/27_0_24A437_vs_27_2_24B5084k.json) |
 | `iPhone17,5` | [27.2 beta (24B5084k) → 27.2 beta 2 (24B5089g)](diffs/iPhone17,5/27_2_24B5084k_vs_27_2_24B5089g/README.md) | [102 fnΔ, +2/-1 str](diffs/iPhone17,5/27_2_24B5084k_vs_27_2_24B5089g/SPTM.md) | [3 kextΔ, 39 fnΔ](diffs/iPhone17,5/27_2_24B5084k_vs_27_2_24B5089g/DART.md) | [provenance](manifests/iPhone17,5/27_2_24B5084k_vs_27_2_24B5089g.json) |
 | `iPhone17,5` | [27.0 (24A437) → 27.0.1 (24A446)](diffs/iPhone17,5/27_0_24A437_vs_27_0_1_24A446/README.md) | [unchanged](diffs/iPhone17,5/27_0_24A437_vs_27_0_1_24A446/SPTM.md) | [unchanged](diffs/iPhone17,5/27_0_24A437_vs_27_0_1_24A446/DART.md) | [provenance](manifests/iPhone17,5/27_0_24A437_vs_27_0_1_24A446.json) |
@@ -26,6 +28,7 @@ Automated high-level firmware diff archive for Apple **SPTM** (Secure Page Table
 | `iPhone17,5` | [27.3 RC (24C65) → 27.3 (24C69)](diffs/iPhone17,5/27_3_24C65_vs_27_3_24C69/README.md) | [unchanged](diffs/iPhone17,5/27_3_24C65_vs_27_3_24C69/SPTM.md) | [unchanged](diffs/iPhone17,5/27_3_24C65_vs_27_3_24C69/DART.md) | [provenance](manifests/iPhone17,5/27_3_24C65_vs_27_3_24C69.json) |
 | `iPhone17,5` | [27.3 (24C69) → 27.4 beta (24D5036h)](diffs/iPhone17,5/27_3_24C69_vs_27_4_24D5036h/README.md) | [56 fnΔ, +1/-1 str](diffs/iPhone17,5/27_3_24C69_vs_27_4_24D5036h/SPTM.md) | [2 kextΔ, 2 fnΔ](diffs/iPhone17,5/27_3_24C69_vs_27_4_24D5036h/DART.md) | [provenance](manifests/iPhone17,5/27_3_24C69_vs_27_4_24D5036h.json) |
 | `iPhone17,5` | [27.3 (24C69) → 27.3.1 (24C101)](diffs/iPhone17,5/27_3_24C69_vs_27_3_1_24C101/README.md) | [unchanged](diffs/iPhone17,5/27_3_24C69_vs_27_3_1_24C101/SPTM.md) | [unchanged](diffs/iPhone17,5/27_3_24C69_vs_27_3_1_24C101/DART.md) | [provenance](manifests/iPhone17,5/27_3_24C69_vs_27_3_1_24C101.json) |
+| `iPhone17,5` | [27.4 beta (24D5036h) → 27.4 beta (24D5036l)](diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/README.md) | [unchanged](diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/SPTM.md) | [unchanged](diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/DART.md) | [provenance](manifests/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l.json) |
 
 ## Tracked Devices
 

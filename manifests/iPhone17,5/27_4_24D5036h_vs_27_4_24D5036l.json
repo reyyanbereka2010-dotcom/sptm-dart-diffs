@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "ios-iPhone17,5-27.4_beta-24D5036h-24D5036l",
+  "platform": "iOS",
+  "device": "iPhone17,5",
+  "major_version": 27,
+  "from": {
+    "version": "27.4 beta",
+    "build": "24D5036h",
+    "channel": "beta",
+    "release_date": "2026-12-15",
+    "input": "iPhone17,5_27.4_24D5036h_Restore.ipsw",
+    "sha256": "3263f62a31c9447f888712ee9001ee32887f03725b64c77a321f6f6ace8335dd"
+  },
+  "to": {
+    "version": "27.4 beta",
+    "build": "24D5036l",
+    "channel": "beta",
+    "release_date": "2026-12-22",
+    "input": "iPhone17,5_27.4_24D5036l_Restore.ipsw",
+    "sha256": "b9581be29b07e2018ebf1b1f8a140d76aef43694c4581b724071b1753df91664"
+  },
+  "summary": {
+    "sptm_status": "unchanged",
+    "sptm_badge": "unchanged",
+    "dart_status": "unchanged",
+    "dart_badge": "unchanged"
+  },
+  "payload": {
+    "entrypoint": "diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/README.md",
+    "sptm_report": "diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/SPTM.md",
+    "dart_report": "diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/DART.md",
+    "summary_json": "diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l/summary.json",
+    "git_tree": null,
+    "logical_bytes": 16126,
+    "path": "diffs/iPhone17,5/27_4_24D5036h_vs_27_4_24D5036l",
+    "tracked_file_count": 4
+  }
+}
