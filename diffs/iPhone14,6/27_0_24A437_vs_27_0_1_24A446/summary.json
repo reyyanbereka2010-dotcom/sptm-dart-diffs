@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "device": "iPhone14,6",
+  "from": {
+    "version": "27.0",
+    "build": "24A437",
+    "channel": "release",
+    "release_date": "2026-09-14",
+    "input": "iPhone14,6_27.0_24A437_Restore.ipsw",
+    "sha256": "daed5abed49ae02d665194080181c3caacfed1edcd080192de856da75a0b4e8d"
+  },
+  "to": {
+    "version": "27.0.1",
+    "build": "24A446",
+    "channel": "release",
+    "release_date": "2026-09-28",
+    "input": "iPhone14,6_27.0.1_24A446_Restore.ipsw",
+    "sha256": "8828610a59676f8d18166af8afb2bb672209921a2ab4fa2d66d488807a78eddc"
+  },
+  "sptm": {
+    "status": "unchanged",
+    "old": {
+      "binname": "sptm.t8110.release",
+      "uuid": "EB8F0265-6796-399D-8BA4-88F1DC626AC5",
+      "size_bytes": 1196064
+    },
+    "new": {
+      "binname": "sptm.t8110.release",
+      "uuid": "EB8F0265-6796-399D-8BA4-88F1DC626AC5",
+      "size_bytes": 1196064
+    },
+    "sections": [
+      {
+        "section": "__TEXT.__cstring",
+        "old_size": 85410,
+        "new_size": 85410,
+        "delta": 0
+      },
+      {
+        "section": "__TEXT.__const",
+        "old_size": 2676,
+        "new_size": 2676,
+        "delta": 0
+      },
+      {
+        "section": "__TEXT.__binname",
+        "old_size": 64,
+        "new_size": 64,
+        "delta": 0
+      },
+      {
+        "section": "__TEXT.__chain_starts",
+        "old_size": 20,
+        "new_size": 20,
+        "delta": 0
+      },
+      {
+        "section": "__DATA_CONST.__const",
+        "old_size": 31472,
+        "new_size": 31472,
+        "delta": 0
+      },
+      {
+        "section": "__LATE_CONST.__late_const",
+        "old_size": 460864,
+        "new_size": 460864,
+        "delta": 0
+      },
+      {
+        "section": "__TEXT_EXEC.__text",
+        "old_size": 374704,
+        "new_size": 374704,
+        "delta": 0
+      },
+      {
+        "section": "__TEXT_EXEC.__exc",
+        "old_size": 8192,
+        "new_size": 8192,
+        "delta": 0
+      },
+      {
+        "section": "__LAST.__pinst",
+        "old_size": 12,
+        "new_size": 12,
+        "delta": 0
+      },
+      {
+        "section": "__DATA.__data",
+        "old_size": 15,
+        "new_size": 15,
+        "delta": 0
+      },
+      {
+        "section": "__DATA.__auth_ptr",
+        "old_size": 24,
+        "new_size": 24,
+        "delta": 0
+      },
+      {
+        "section": "__DATA.__bss",
+        "old_size": 24488,
+        "new_size": 24488,
+        "delta": 0
+      },
+      {
+        "section": "__DATA.__common",
+        "old_size": 46216,
+        "new_size": 46216,
+        "delta": 0
+      },
+      {
+        "section": "__BOOTDATA.__data",
+        "old_size": 98304,
+        "new_size": 98304,
+        "delta": 0
+      }
+    ],
+    "strings": {
+      "old_count": 2449,
+      "new_count": 2449,
+      "added_count": 0,
+      "removed_count": 0,
+      "ignored_timestamps": {
+        "old": 0,
+        "new": 0
+      },
+      "added": [],
+      "removed": [],
+      "by_category": {}
+    },
+    "text_functions": {
+      "old_count": 631,
+      "new_count": 631,
+      "identical": 631,
+      "changed_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "unpaired_blocks": 0,
+      "changed": [],
+      "added": [],
+      "removed": []
+    },
+    "exc_functions": {
+      "old_count": 1,
+      "new_count": 1,
+      "identical": 1,
+      "changed_count": 0,
+      "added_count": 0,
+      "removed_count": 0,
+      "unpaired_blocks": 0,
+      "changed": [],
+      "added": [],
+      "removed": []
+    }
+  },
+  "dart": {
+    "status": "unchanged",
+    "discovered_kexts": [
+      "com.apple.driver.AppleT8110DART",
+      "com.apple.driver.IODARTFamily"
+    ],
+    "added_kexts": [],
+    "removed_kexts": [],
+    "kexts": {
+      "com.apple.driver.AppleT8110DART": {
+        "kext": "com.apple.driver.AppleT8110DART",
+        "status": "unchanged",
+        "old_vmaddr": "0xfffffff00773f050",
+        "new_vmaddr": "0xfffffff00773f050",
+        "sections": [
+          {
+            "section": "__TEXT.__const",
+            "old_size": 96,
+            "new_size": 96,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT.__cstring",
+            "old_size": 10593,
+            "new_size": 10593,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT_EXEC.__text",
+            "old_size": 65472,
+            "new_size": 65472,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT_EXEC.__auth_stubs",
+            "old_size": 800,
+            "new_size": 800,
+            "delta": 0
+          },
+          {
+            "section": "__DATA.__data",
+            "old_size": 200,
+            "new_size": 200,
+            "delta": 0
+          },
+          {
+            "section": "__DATA.__common",
+            "old_size": 56,
+            "new_size": 56,
+            "delta": 0
+          },
+          {
+            "section": "__DATA.__bss",
+            "old_size": 8,
+            "new_size": 8,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__mod_init_func",
+            "old_size": 8,
+            "new_size": 8,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__mod_term_func",
+            "old_size": 8,
+            "new_size": 8,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__const",
+            "old_size": 1936,
+            "new_size": 1936,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__kalloc_type",
+            "old_size": 704,
+            "new_size": 704,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__kalloc_var",
+            "old_size": 1040,
+            "new_size": 1040,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__auth_got",
+            "old_size": 400,
+            "new_size": 400,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__got",
+            "old_size": 64,
+            "new_size": 64,
+            "delta": 0
+          }
+        ],
+        "strings": {
+          "old_count": 235,
+          "new_count": 235,
+          "added_count": 0,
+          "removed_count": 0,
+          "ignored_timestamps": {
+            "old": 0,
+            "new": 0
+          },
+          "added": [],
+          "removed": [],
+          "by_category": {}
+        },
+        "functions": {
+          "old_count": 169,
+          "new_count": 169,
+          "identical": 169,
+          "changed_count": 0,
+          "added_count": 0,
+          "removed_count": 0,
+          "unpaired_blocks": 0,
+          "changed": [],
+          "added": [],
+          "removed": []
+        }
+      },
+      "com.apple.driver.IODARTFamily": {
+        "kext": "com.apple.driver.IODARTFamily",
+        "status": "unchanged",
+        "old_vmaddr": "0xfffffff00781c2b0",
+        "new_vmaddr": "0xfffffff00781c2b0",
+        "sections": [
+          {
+            "section": "__TEXT.__cstring",
+            "old_size": 7931,
+            "new_size": 7931,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT.__const",
+            "old_size": 32,
+            "new_size": 32,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT_EXEC.__text",
+            "old_size": 81832,
+            "new_size": 81832,
+            "delta": 0
+          },
+          {
+            "section": "__TEXT_EXEC.__auth_stubs",
+            "old_size": 1136,
+            "new_size": 1136,
+            "delta": 0
+          },
+          {
+            "section": "__DATA.__data",
+            "old_size": 200,
+            "new_size": 200,
+            "delta": 0
+          },
+          {
+            "section": "__DATA.__common",
+            "old_size": 376,
+            "new_size": 376,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__mod_init_func",
+            "old_size": 56,
+            "new_size": 56,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__mod_term_func",
+            "old_size": 56,
+            "new_size": 56,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__const",
+            "old_size": 9944,
+            "new_size": 9944,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__kalloc_type",
+            "old_size": 1024,
+            "new_size": 1024,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__kalloc_var",
+            "old_size": 1040,
+            "new_size": 1040,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__auth_got",
+            "old_size": 568,
+            "new_size": 568,
+            "delta": 0
+          },
+          {
+            "section": "__DATA_CONST.__got",
+            "old_size": 184,
+            "new_size": 184,
+            "delta": 0
+          }
+        ],
+        "strings": {
+          "old_count": 227,
+          "new_count": 227,
+          "added_count": 0,
+          "removed_count": 0,
+          "ignored_timestamps": {
+            "old": 0,
+            "new": 0
+          },
+          "added": [],
+          "removed": [],
+          "by_category": {}
+        },
+        "functions": {
+          "old_count": 398,
+          "new_count": 398,
+          "identical": 398,
+          "changed_count": 0,
+          "added_count": 0,
+          "removed_count": 0,
+          "unpaired_blocks": 0,
+          "changed": [],
+          "added": [],
+          "removed": []
+        }
+      }
+    }
+  }
+}
