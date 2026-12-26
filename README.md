@@ -53,6 +53,10 @@ Automated high-level firmware diff archive for Apple **SPTM** (Secure Page Table
 | :--- | :--- | :--- | :--- | :---: |
 | `iPhone17,5` | `t8140` | iPhone 16e (A18 / t8140) | `27.0 (24A437)` | ✅ |
 | `iPhone14,6` | `t8110` | iPhone SE 3 (A15 / t8110) | `27.0 (24A437)` | ✅ |
+| `iPhone19,4` | `t8160` | iPhone Duo (A20 Pro / t8160) | `27.1 (24A94425)` | ✅ |
+| `iPhone19,2` | `t8160` | iPhone 18 Pro (A20 Pro / t8160) | `27.0 (24A437)` | ✅ |
+| `iPhone19,3` | `t8160` | iPhone 18 Pro Max US (A20 Pro / t8160) | `27.0 (24A437)` | ✅ |
+| `iPhone19,7` | `t8160` | iPhone 18 Pro Max Global (A20 Pro / t8160) | `27.0 (24A437)` | ✅ |
 
 ## Layout and Usage
 

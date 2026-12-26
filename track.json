@@ -27,6 +27,46 @@
         "version": "27.0",
         "build": "24A437"
       }
+    },
+    {
+      "device": "iPhone19,4",
+      "soc": "t8160",
+      "label": "iPhone Duo (A20 Pro / t8160)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.1",
+        "build": "24A94425"
+      }
+    },
+    {
+      "device": "iPhone19,2",
+      "soc": "t8160",
+      "label": "iPhone 18 Pro (A20 Pro / t8160)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.0",
+        "build": "24A437"
+      }
+    },
+    {
+      "device": "iPhone19,3",
+      "soc": "t8160",
+      "label": "iPhone 18 Pro Max US (A20 Pro / t8160)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.0",
+        "build": "24A437"
+      }
+    },
+    {
+      "device": "iPhone19,7",
+      "soc": "t8160",
+      "label": "iPhone 18 Pro Max Global (A20 Pro / t8160)",
+      "enabled": true,
+      "anchor": {
+        "version": "27.0",
+        "build": "24A437"
+      }
     }
   ]
 }
